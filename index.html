@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zenith Countdown | Time in Focus</title>
+    <meta name="description" content="A modern, high-end countdown timer for your most important dates.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="background-blobs">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
+
+    <main class="container">
+        <header class="header">
+            <h1 class="logo">ZENITH</h1>
+            <p class="tagline">COUNTDOWN TO THE EXTRAORDINARY</p>
+        </header>
+
+        <section id="setup-view" class="glass-card fade-in">
+            <div class="input-group">
+                <label for="event-title">What are we waiting for?</label>
+                <input type="text" id="event-title" placeholder="E.g., Launch Day, Wedding, Graduation" maxlength="40">
+            </div>
+            
+            <div class="input-group">
+                <label for="target-date">The Moment</label>
+                <input type="datetime-local" id="target-date">
+            </div>
+
+            <button id="start-btn" class="btn-primary">START COUNTDOWN</button>
+        </section>
+
+        <section id="countdown-view" class="glass-card hidden">
+            <h2 id="display-title" class="event-display-title"></h2>
+            
+            <div class="timer-grid">
+                <div class="timer-unit">
+                    <span id="days" class="number">00</span>
+                    <span class="label">DAYS</span>
+                </div>
+                <div class="timer-unit">
+                    <span id="hours" class="number">00</span>
+                    <span class="label">HOURS</span>
+                </div>
+                <div class="timer-unit">
+                    <span id="minutes" class="number">00</span>
+                    <span class="label">MINS</span>
+                </div>
+                <div class="timer-unit">
+                    <span id="seconds" class="number">00</span>
+                    <span class="label">SECS</span>
+                </div>
+            </div>
+
+            <div class="controls">
+                <button id="reset-btn" class="btn-secondary">RESET</button>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2026 ZENITH DESIGN LABS</p>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>
